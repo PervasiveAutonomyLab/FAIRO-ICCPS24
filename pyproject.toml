@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "FAIRO: Fairness-aware sequential decision making for human-in-the-loop CPS (ICCPS 2024)"
 readme = "README.md"
 requires-python = ">=3.9"
-license = "MIT"
+license = "Apache-2.0"
 authors = [
   { name = "Tianyu Zhao", email = "tzhao15@uci.edu" },
 ]
