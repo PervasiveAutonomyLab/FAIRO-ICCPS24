@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+src/*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+*.egg-info/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local / non-public provenance
+archive/
+
+# Experiment outputs
+experiments/outputs/*
+!experiments/outputs/.gitkeep
+*.npy
+*.png
+*.csv
+!matlab/**/*.mat
+
+# MATLAB / Simulink build artifacts
+**/slprj/
+*.slxc
+*.autosave
+*.slx.original
+
+# Jupyter
+.ipynb_checkpoints/
